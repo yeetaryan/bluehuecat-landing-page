@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
+    // Explicit URL wins; on Vercel fall back to the production domain so social previews resolve.
+    NEXT_PUBLIC_SITE_URL:
+      process.env.NEXT_PUBLIC_SITE_URL ??
+      (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}/` : ""),
     NEXT_PUBLIC_BUILD_YEAR: String(new Date().getFullYear()),
   },
   turbopack: {
