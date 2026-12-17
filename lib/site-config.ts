@@ -38,7 +38,7 @@ export const HERO = {
 } as const
 
 export const ABOUT = {
-  eyebrow: "01 / About",
+  eyebrow: "About",
   heading: "What's the internet without a little curiosity?",
   intro: "I like tech, cinema, art and I post things regarding that.",
   cards: [
@@ -64,9 +64,9 @@ export const ABOUT = {
 } as const
 
 export const EXPLORE = {
-  eyebrow: "02 / Explore",
+  eyebrow: "Explore",
   heading: "Pick your corner of the internet.",
-  body: "Different platforms, different moods. No algorithm required.",
+  body: "Each platform does something different.",
   /** "What are you in the mood for?" picker. Each mood spotlights the destinations listed in `ids`. */
   moodPrompt: "What are you in the mood for?",
   moods: [
@@ -88,7 +88,7 @@ export const EXPLORE = {
 } as const
 
 export const FEATURED = {
-  eyebrow: "03 / Featured",
+  eyebrow: "Featured",
   heading: "Things worth checking out.",
   items: [
     {

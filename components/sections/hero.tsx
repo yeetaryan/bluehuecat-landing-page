@@ -41,7 +41,6 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 sm:px-8 lg:min-h-[44rem] lg:grid-cols-[1.1fr_0.9fr] lg:gap-6 lg:pb-24">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-3.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-mute sm:text-xs">
-            <span aria-hidden className="size-1.5 rounded-full bg-cyan" />
             {HERO.eyebrow}
           </p>
 
@@ -60,7 +59,7 @@ export function Hero() {
             <a
               ref={ctaRef}
               href={HERO.primaryCta.href}
-              className="group inline-flex h-14 items-center justify-center gap-2 rounded-full bg-ink px-8 text-base font-semibold text-midnight transition hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_10px_40px_-12px_#6ccfe6] active:scale-[0.98]"
+              className="group inline-flex h-14 items-center justify-center gap-2 rounded-full bg-ink px-8 text-base font-semibold text-midnight transition hover:-translate-y-0.5 hover:bg-white active:scale-[0.98]"
             >
               {HERO.primaryCta.label}
               <ArrowDown aria-hidden className="size-4 transition group-hover:translate-y-0.5" />

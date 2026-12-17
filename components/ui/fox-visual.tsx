@@ -3,7 +3,7 @@ import { Clapperboard, Cpu, Laugh } from "lucide-react"
 
 function Chip({ className, children }: { className?: string; children: React.ReactNode }) {
   return (
-    <div className={`absolute z-10 flex items-center gap-2 rounded-2xl border border-white/10 bg-navy/70 px-3.5 py-2 text-xs font-semibold shadow-[0_12px_40px_-12px_rgb(0_0_0/0.6)] backdrop-blur-md ${className ?? ""}`}>
+    <div className={`absolute z-10 flex items-center gap-2 rounded-2xl border border-white/10 bg-navy px-3.5 py-2 text-xs font-semibold ${className ?? ""}`}>
       {children}
     </div>
   )
